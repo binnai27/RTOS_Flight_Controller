@@ -1,0 +1,13 @@
+# Build directories and binaries
+build/
+*.o
+*.out
+
+# Editor temporary files
+*~
+.kate-swp
+.vscode/
+
+# Python cache
+__pycache__/
+*.pyc
