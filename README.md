@@ -8,7 +8,7 @@ A C-based **Software-In-The-Loop (SITL)** real-time flight controller built on *
 
 ![SITL Telemetry & Jitter Plot](docs/telemetry_plot.png)
 
-*The plot displays real-time Pitch angle tracking (top), inverse motor thrust response $M_1$ vs $M_2$ (middle), and worst-case execution jitter remaining bounded at $\sim 1.5\text{ ms}$ (bottom).*
+*The plot displays real-time Pitch angle tracking (top), inverse motor thrust response M1 vs M2 (middle), and worst-case execution jitter remaining bounded at ~1.5 ms (bottom).*
 
 ---
 
