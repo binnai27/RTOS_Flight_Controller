@@ -18,9 +18,9 @@ The software architecture consists of three concurrent, prioritized FreeRTOS tas
 
 | Task Name | Priority | Frequency / Period | Description |
 | :--- | :--- | :--- | :--- |
-| **`vTaskIMUReadout`** | `4` (Highest) | 500Hz ($2\text{ ms}$) | Simulates high-frequency IMU sensor sampling (Accelerometer & Gyroscope). |
-| **`vTaskAttitudePID`** | `3` | $100\text{ Hz}$ ($10\text{ ms}$) | Runs Complementary Filter sensor fusion and discrete PID loop for dynamic motor thrust corrections. |
-| **`vTaskTelemetry`** | `1` (Lowest) | $10\text{ Hz}$ ($100\text{ ms}$) | Formats system state into JSON and streams telemetry over POSIX UDP sockets (`127.0.0.1:5555`). |
+| **`vTaskIMUReadout`** | `4` (Highest) | 500Hz (2 ms) | Simulates high-frequency IMU sensor sampling (Accelerometer & Gyroscope). |
+| **`vTaskAttitudePID`** | `3` | 100 Hz (10 ms) | Runs Complementary Filter sensor fusion and discrete PID loop for dynamic motor thrust corrections. |
+| **`vTaskTelemetry`** | `1` (Lowest) | 10 Hz (100 ms) | Formats system state into JSON and streams telemetry over POSIX UDP sockets (`127.0.0.1:5555`). |
 
 ### Key Hardware & RTOS Features
 * **Thread Safety:** Lock-free atomic overwrites via `xQueueOverwrite` for sensor data and mutex protection via `xSemaphoreCreateMutex` for global state.
